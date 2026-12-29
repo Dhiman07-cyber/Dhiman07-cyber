@@ -1,21 +1,15 @@
 <div align="center">
-  <!-- Header Banner -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:312e81&height=170&section=header&text=Dhiman%20Saikia&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20Systems%20%C2%B7%20Mobile%20%C2%B7%20AI%20Engineer&descSize=18&descAlignY=62&descColor=93c5fd" alt="Dhiman Saikia Header Banner" />
-
-  <!-- Circular Profile Portrait -->
-  <img src="./avatar.png" alt="Dhiman Saikia" width="148" height="148" />
-
-  <br />
-  <br />
+  <!-- Minimal Header Banner -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:312e81&height=135&section=header&text=Full-Stack%20%C2%B7%20Mobile%20%C2%B7%20AI%20Builder&fontSize=28&fontColor=f8fafc&fontAlignY=46" alt="Header Banner" />
 
   <!-- Animated Typing Tagline & Quote -->
   <a href="https://github.com/Dhiman07-cyber">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1100&color=60A5FA&center=true&vCenter=true&width=640&lines=Be+the+reason+of+someone's+smile.;Building+real-time+transit+systems+(AdtU+ITMS);Full-Stack+%C2%B7+Mobile+%C2%B7+Self-Hosted+AI+%26+MCP;Assam%2C+India" alt="Typing tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1100&color=60A5FA&center=true&vCenter=true&width=640&lines=Be+the+reason+of+someone's+smile.;Building+practical+apps+that+solve+real+problems;Web+%C2%B7+Mobile+%C2%B7+Realtime+%C2%B7+Self-Hosted+AI;Assam%2C+India" alt="Typing tagline" />
   </a>
 
   <br />
 
-  <!-- Primary Contact & Social Actions -->
+  <!-- Primary Contact & Sponsor Actions -->
   <p>
     <a href="https://www.linkedin.com/in/dhimansaikia"><img src="https://img.shields.io/badge/LinkedIn-dhimansaikia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:dhimansaikia2007@gmail.com"><img src="https://img.shields.io/badge/Email-dhimansaikia2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -24,7 +18,6 @@
 
   <!-- Quick Profile Signals -->
   <p>
-    <img src="https://img.shields.io/badge/Location-Assam%2C_India-f97316?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
     <img src="https://img.shields.io/github/followers/Dhiman07-cyber?style=flat-square&logo=github&label=Followers&color=1f6feb" alt="Followers" />
     <img src="https://img.shields.io/github/stars/Dhiman07-cyber?style=flat-square&logo=github&label=Total%20Stars&color=eab308" alt="Total Stars" />
     <img src="https://img.shields.io/badge/Public_Repos-13-16a34a?style=flat-square&logo=github" alt="Public Repos" />
@@ -35,14 +28,13 @@
 
 ### About Me
 
-I engineer **production-focused, real-world software end-to-end** — from relational database architecture, concurrency locks, and real-time WebSocket infrastructure to responsive web/mobile UIs, CI/CD release pipelines, and observability.
+I enjoy turning real-world ideas into **reliable, fast, and easy-to-use software** — taking products from database design and backend APIs all the way to clean web/mobile experiences, CI/CD, and cloud deployment.
 
-- **Based in:** Assam, India
-- **Reach me:** [dhimansaikia2007@gmail.com](mailto:dhimansaikia2007@gmail.com) · [linkedin.com/in/dhimansaikia](https://www.linkedin.com/in/dhimansaikia)
-- **Currently building:** [**AdtU_ITMS**](https://github.com/Dhiman07-cyber/AdtU_ITMS) (real-time campus bus tracking & transit management platform) with [@NayandG07](https://github.com/NayandG07)
-- **Also building:** [**clip-casts-YT**](https://github.com/Dhiman07-cyber/clip-casts-YT) — a free, local, self-hosted AI video clipping studio & MCP automation hub
-- **Core interests:** High-concurrency web systems, WebSockets & Redis Pub/Sub, mobile engineering (Flutter & Capacitor), local LLMs / MCP workflows, and practical cloud & DevOps
-- **Philosophy:** *"Be the reason of someone's smile."*
+- **Currently building:** [**AdtU_ITMS**](https://github.com/Dhiman07-cyber/AdtU_ITMS) — a live campus bus tracking & transport management platform with [@NayandG07](https://github.com/NayandG07)
+- **Side project:** [**clip-casts-YT**](https://github.com/Dhiman07-cyber/clip-casts-YT) — a free, local, self-hosted AI video clipping studio & MCP automation hub
+- **What I love working on:** Clean full-stack apps, live maps & real-time updates, mobile apps (Flutter & Capacitor), and practical AI tools that genuinely save people time
+- **Open to:** Collaborating on impactful web, mobile, and open-source AI projects
+- **Quote I live by:** *"Be the reason of someone's smile."*
 
 ---
 
@@ -108,7 +100,7 @@ I engineer **production-focused, real-world software end-to-end** — from relat
 
 | Project | What It Does | Core Stack |
 |---|---|---|
-| **[AdtU_ITMS](https://github.com/Dhiman07-cyber/AdtU_ITMS)**<br/><sub>[Live Web App](https://adtu-itms.vercel.app) · [COOL ITMS APK](https://github.com/Dhiman07-cyber/AdtU_ITMS/releases/latest)</sub> | High-concurrency university bus tracking & transit management platform for Assam down town University — sub-second live GPS, WebSocket clustering, HMAC QR boarding passes, Razorpay payments, Sentry & automated Android APK releases | `Next.js 16` `React 19` `TypeScript` `Supabase RLS` `Redis 7` `Capacitor 8` `Docker` |
+| **[AdtU_ITMS](https://github.com/Dhiman07-cyber/AdtU_ITMS)**<br/><sub>[Live Web App](https://adtu-itms.vercel.app) · [COOL ITMS APK](https://github.com/Dhiman07-cyber/AdtU_ITMS/releases/latest)</sub> | Real-time university bus tracking & transit management platform for Assam down town University — live GPS, WebSocket updates, QR boarding passes, Razorpay payments, Sentry & automated Android APK releases | `Next.js 16` `React 19` `TypeScript` `Supabase RLS` `Redis 7` `Capacitor 8` `Docker` |
 | **[clip-casts-YT](https://github.com/Dhiman07-cyber/clip-casts-YT)** | Free, local & self-hosted AI video clipping studio, local LLMs, MCP-powered workflows, word-synced 9:16 vertical cuts & multi-channel YouTube Shorts publishing and analytics | `Python` `TypeScript` `Docker` `Local LLMs` `MCP` |
 | **[Attendify](https://github.com/Dhiman07-cyber/Attendify)** | Student attendance tracker with semester-wise subjects, timetables, holidays, attendance forecasts, recovery calculations & safe-absence math | `Flutter` `Dart` `FastAPI` `Supabase` |
 | **[career-insider](https://github.com/Dhiman07-cyber/career-insider)**<br/><sub>[Live App](https://career-insider.netlify.app)</sub> | Career intelligence platform aggregating GitHub, LeetCode & Codeforces activity to surface skill gaps and generate personalized learning roadmaps | `React` `Node.js` `FastAPI` `Python` `Docker` |
@@ -135,8 +127,8 @@ I engineer **production-focused, real-world software end-to-end** — from relat
 ### GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dhiman07-cyber&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=22d3ee" alt="Dhiman's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhiman07-cyber&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Dhiman07-cyber&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=22d3ee" alt="Dhiman's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Dhiman07-cyber&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa" alt="Top Languages" />
 </div>
 
 <div align="center">
